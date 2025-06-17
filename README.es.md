@@ -35,7 +35,7 @@ https://github.com/4GeeksAcademy/html-hello
 ## 📒 Recursos
 Solo si estás usando Bootstrap: aquí está la [documentación de Bootstrap 5 sobre formularios](https://getbootstrap.com/docs/5.0/forms/overview/). Intenta entender el código HTML detrás de los ejemplos para que puedas modificarlos en tu solución.
 
-## Estrategia
+## Estrategia:
 
 ### Si no estás usando Bootstrap
 

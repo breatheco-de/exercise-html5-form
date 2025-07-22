@@ -1,0 +1,65 @@
+
+.entorno{
+    width: 75rem !important;
+}
+.form-control{
+    display: flex;
+    flex-direction: row;
+}
+
+.inputCard{
+    width: 480px !important;
+   /*  margin-left: 20px !important; */
+}
+.inputCvc{
+    width: 310px !important;
+}
+.inputAmount{
+    width: 310px !important;
+}
+
+.input-w2{
+    width: 560px !important;
+}
+
+.inputCity{
+    width: 560px !important;
+}
+.inputState{
+    width: 250px !important;
+    
+}
+.inputPostal{
+    width: 250px !important;
+}
+
+ul{
+    list-style:none !important;
+    background-color: rgb(177, 176, 176) !important;
+    width: 295px;
+    height: 45px;
+    justify-content: center;
+    align-items: center; 
+    padding: 0px !important;
+}
+
+li{
+    padding: 0 10px 0 5px;
+}
+
+.textarea{
+    padding: 0 0 0 180px !important;
+}
+
+textarea{
+    width: 500px !important;
+    height: 100px;
+}
+
+.botones{
+    height: 80px;
+}
+
+button{
+   height: 50px;
+}
